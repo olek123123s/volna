@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLNA — музыка без границ</title>
+<meta name="description" content="VOLNA — музыка из SoundCloud: поиск, подборки и фоновое воспроизведение.">
+<meta name="theme-color" content="#ff5500">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="VOLNA">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+<link rel="apple-touch-icon" href="./assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="is-paused">
+<div class="bg" aria-hidden="true">
+  <span class="bg__orb bg__orb--1"></span>
+  <span class="bg__orb bg__orb--2"></span>
+  <span class="bg__orb bg__orb--3"></span>
+</div>
+<div class="noise" aria-hidden="true"></div>
+<div class="scrim" id="scrim"></div>
+
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <button class="brand" id="brand" aria-label="На главную">
+      <span class="brand__mark">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><defs><linearGradient id="bg1" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M3 19c3.2 0 3.2-9 6.5-9s3.2 12 6.5 12 3.3-16 6.5-16 3.2 9 6.5 9" stroke="url(#bg1)" stroke-width="2.6" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__name">VOLNA<span class="brand__dot">.</span></span>
+    </button>
+
+    <nav class="nav" aria-label="Разделы">
+      <button class="nav__item is-active" data-nav="home"><span data-icon="home"></span><span>Главная</span></button>
+      <button class="nav__item" data-nav="search"><span data-icon="search"></span><span>Поиск</span></button>
+      <button class="nav__item" data-nav="library"><span data-icon="library"></span><span>Библиотека</span></button>
+    </nav>
+
+    <div class="sidebar__section">
+      <div class="sidebar__head">
+        <span>Плейлисты</span>
+        <button class="icon-btn icon-btn--sm" id="createPlaylist" title="Создать плейлист" aria-label="Создать плейлист"><span data-icon="plus"></span></button>
+      </div>
+      <div class="playlist-list" id="playlistList"></div>
+    </div>
+
+    <div class="sidebar__foot">
+      <div class="account" id="accountBox"></div>
+      <button class="side-cta side-cta--install" id="installBtn" hidden><span data-icon="upload"></span><span>Установить VOLNA</span></button>
+      <button class="side-cta" id="openLinkModal"><span data-icon="link"></span><span>Добавить по ссылке</span></button>
+      <p class="side-note">Треки и воспроизведение — SoundCloud. VOLNA не хранит музыку.</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Меню"><span data-icon="menu"></span></button>
+      <div class="crumbs" id="pageTitle">Главная</div>
+      <form class="search" id="searchForm" role="search">
+        <span data-icon="search" class="search__ico"></span>
+        <input id="searchInput" type="text" placeholder="Артист, трек или настроение…" autocomplete="off" spellcheck="false" aria-label="Поиск музыки">
+        <button class="search__clear" id="clearSearch" type="button" aria-label="Очистить" hidden><span data-icon="close"></span></button>
+        <kbd class="search__kbd">/</kbd>
+      </form>
+      <button class="icon-btn account-btn" id="accountBtn" aria-label="Аккаунт" title="Аккаунт"><span data-icon="user"></span></button>
+      <button class="btn btn--grad add-btn" id="addBtn" aria-label="Добавить музыку"><span data-icon="plus"></span><span class="label">Добавить</span></button>
+    </header>
+
+    <section id="view" class="view" aria-live="polite"></section>
+
+    <footer class="foot">
+      <span>VOLNA · плеер без лишнего</span>
+      <span>Пробел — пауза · ← → — перемотка · N / P — треки</span>
+    </footer>
+  </main>
+</div>
+
+<div class="player" id="player">
+  <div class="p-track">
+    <div class="p-art" id="pArt">
+      <span class="p-art__ph"><span data-icon="music"></span></span>
+      <img id="pArtImg" alt="" hidden>
+    </div>
+    <div class="p-meta">
+      <div class="p-title" id="pTitle">Ничего не играет</div>
+      <div class="p-artist" id="pArtist">Выбери трек — и погнали</div>
+    </div>
+    <button class="icon-btn p-like" id="pLike" aria-label="В избранное" title="В избранное"><span data-icon="heart"></span></button>
+  </div>
+
+  <div class="p-center">
+    <div class="p-controls">
+      <button class="icon-btn ctl" id="shuffleBtn" title="Перемешать"><span data-icon="shuffle"></span></button>
+      <button class="icon-btn ctl" id="prevBtn" title="Предыдущий"><span data-icon="prev"></span></button>
+      <button class="play-btn" id="playBtn" aria-label="Воспроизвести"><span data-icon="play"></span></button>
+      <button class="icon-btn ctl" id="nextBtn" title="Следующий"><span data-icon="next"></span></button>
+      <button class="icon-btn ctl ctl--repeat" id="repeatBtn" title="Повтор"><span data-icon="repeat"></span><span class="ctl__one">1</span></button>
+    </div>
+    <div class="p-progress-row">
+      <span class="p-time" id="curTime">0:00</span>
+      <div class="p-progress" id="progress" role="slider" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+        <div class="p-progress__track"></div>
+        <div class="p-progress__buffer" id="pBuffer"></div>
+        <div class="p-progress__fill" id="pFill"></div>
+        <div class="p-progress__knob" id="pKnob"></div>
+      </div>
+      <span class="p-time" id="durTime">0:00</span>
+    </div>
+  </div>
+
+  <div class="p-right">
+    <div class="eq eq--player" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <button class="icon-btn" id="muteBtn" title="Звук"><span data-icon="volume"></span></button>
+    <input class="p-volume" id="volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Громкость">
+    <button class="icon-btn" id="queueBtn" title="Очередь"><span data-icon="queue"></span></button>
+  </div>
+</div>
+
+<aside class="queue" id="queuePanel" aria-label="Очередь воспроизведения">
+  <div class="queue__head">
+    <div>
+      <div class="queue__title">Очередь</div>
+      <div class="queue__sub" id="queueSub">Пусто</div>
+    </div>
+    <div class="queue__actions">
+      <button class="icon-btn" id="clearQueue" title="Очистить очередь" aria-label="Очистить очередь"><span data-icon="trash"></span></button>
+      <button class="icon-btn" id="closeQueue" title="Закрыть" aria-label="Закрыть"><span data-icon="close"></span></button>
+    </div>
+  </div>
+  <div class="queue__list" id="queueList"></div>
+</aside>
+
+<div class="scdock" id="scDock" aria-label="Официальный SoundCloud-плеер">
+  <div class="scdock__head">
+    <span class="scdock__label"><span class="scdock__mark">♫</span> SOUNDCloud</span>
+    <div class="scdock__actions">
+      <a class="icon-btn icon-btn--sm" id="scOpenTrack" href="https://soundcloud.com/" target="_blank" rel="noopener" aria-label="Открыть на SoundCloud" title="Открыть на SoundCloud"><span data-icon="external"></span></a>
+      <button class="icon-btn icon-btn--sm" id="closeSc" aria-label="Закрыть SoundCloud-плеер" title="Закрыть"><span data-icon="close"></span></button>
+    </div>
+  </div>
+  <div class="scdock__frame" id="scHolder">
+    <div class="scdock__ph" id="scPh">Выбери трек SoundCloud — его официальный плеер появится здесь.</div>
+  </div>
+  <div class="scdock__hint">Официальный SoundCloud Player · фоновое воспроизведение зависит от браузера и устройства</div>
+</div>
+
+<div class="ytdock" id="ytDock" aria-label="YouTube плеер">
+  <div class="ytdock__head">
+    <span class="ytdock__label"><span class="ytdock__dot"></span>YouTube</span>
+    <button class="icon-btn icon-btn--sm" id="closeYt" aria-label="Закрыть видео"><span data-icon="close"></span></button>
+  </div>
+  <div class="ytdock__frame" id="ytFrame">
+    <div class="ytdock__ph" id="ytPh">Подключаем YouTube…</div>
+    <div class="ytdock__holder" id="ytHolder"><div id="ytPlayer"></div></div>
+  </div>
+  <div class="ytdock__hint">Официальный встроенный плеер. Видео нельзя скрыть — так работают правила YouTube.</div>
+</div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__panel" id="modalPanel" role="dialog" aria-modal="true"></div>
+</div>
+
+<div class="drop" id="drop">
+  <div class="drop__inner">
+    <span data-icon="upload"></span>
+    <strong>Отпусти файлы</strong>
+    <span>mp3, wav, flac, m4a, ogg, opus</span>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<input type="file" id="fileInput" accept="audio/*,.mp3,.wav,.flac,.m4a,.ogg,.opus,.aac" multiple hidden>
+<audio id="audio" preload="metadata"></audio>
+
+<script src="https://w.soundcloud.com/player/api.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

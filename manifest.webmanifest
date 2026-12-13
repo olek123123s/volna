@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "VOLNA — SoundCloud player",
+  "short_name": "VOLNA",
+  "description": "Музыкальный плеер с каталогом SoundCloud",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f4f2",
+  "theme_color": "#ff5500",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
