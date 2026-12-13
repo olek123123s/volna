@@ -1,0 +1,845 @@
+{
+  "source": "SoundCloud",
+  "tracks": [
+    {
+      "id": "731972317",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "Дежавю",
+      "url": "https://soundcloud.com/kizaru_hf/dezhavu",
+      "duration": 170,
+      "artwork": "https://i1.sndcdn.com/artworks-3pZoQlpmiUR0sjDn-tyIwXw-t500x500.jpg",
+      "plays": 20306482
+    },
+    {
+      "id": "1145778634",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "99 Problems",
+      "url": "https://soundcloud.com/kizaru_hf/99-problems-1",
+      "duration": 156,
+      "artwork": "https://i1.sndcdn.com/artworks-KjSDs8YeotlctN2y-HDPihQ-t500x500.jpg",
+      "plays": 14551982
+    },
+    {
+      "id": "1145778094",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "Bandana",
+      "url": "https://soundcloud.com/kizaru_hf/bandana-1",
+      "duration": 149,
+      "artwork": "https://i1.sndcdn.com/artworks-KjSDs8YeotlctN2y-HDPihQ-t500x500.jpg",
+      "plays": 13189459
+    },
+    {
+      "id": "1145778322",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "Million",
+      "url": "https://soundcloud.com/kizaru_hf/million-1",
+      "duration": 132,
+      "artwork": "https://i1.sndcdn.com/artworks-KjSDs8YeotlctN2y-HDPihQ-t500x500.jpg",
+      "plays": 11728007
+    },
+    {
+      "id": "1512171610",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "Зеркало",
+      "url": "https://soundcloud.com/kizaru_hf/zerkalo",
+      "duration": 151,
+      "artwork": "https://i1.sndcdn.com/artworks-B2dVmsDr0PSADqAX-cUy3XQ-t500x500.jpg",
+      "plays": 9653362
+    },
+    {
+      "id": "1145778535",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "Big Tymers",
+      "url": "https://soundcloud.com/kizaru_hf/big-tymers-1",
+      "duration": 188,
+      "artwork": "https://i1.sndcdn.com/artworks-KjSDs8YeotlctN2y-HDPihQ-t500x500.jpg",
+      "plays": 9628745
+    },
+    {
+      "id": "1112323627",
+      "artistKey": "Kizaru",
+      "artist": "kizaru",
+      "title": "Никто не нужен",
+      "url": "https://soundcloud.com/kizaru_hf/nikto-ne-nuzen",
+      "duration": 196,
+      "artwork": "https://i1.sndcdn.com/artworks-E3FCAyUfzV6uByMP-jnli7w-t500x500.jpg",
+      "plays": 9349485
+    },
+    {
+      "id": "1858119813",
+      "artistKey": "Big Baby Tape",
+      "artist": "Big Baby Tape",
+      "title": "Supersonic",
+      "url": "https://soundcloud.com/tapeboss/supersonic",
+      "duration": 161,
+      "artwork": "https://i1.sndcdn.com/artworks-83eBLNDPkZhFCkzH-OTTuIQ-t500x500.jpg",
+      "plays": 12657244
+    },
+    {
+      "id": "1858119771",
+      "artistKey": "Big Baby Tape",
+      "artist": "Big Baby Tape",
+      "title": "Ameli (feat. Toxi$)",
+      "url": "https://soundcloud.com/tapeboss/ameli-feat-toxi",
+      "duration": 176,
+      "artwork": "https://i1.sndcdn.com/artworks-83eBLNDPkZhFCkzH-OTTuIQ-t500x500.jpg",
+      "plays": 12497908
+    },
+    {
+      "id": "1892634288",
+      "artistKey": "Big Baby Tape",
+      "artist": "Big Baby Tape",
+      "title": "Turbo (Majestic)",
+      "url": "https://soundcloud.com/tapeboss/turbo-majestic",
+      "duration": 172,
+      "artwork": "https://i1.sndcdn.com/artworks-tOdaKoS7qidM7ZSM-25btmQ-t500x500.jpg",
+      "plays": 12068106
+    },
+    {
+      "id": "708407809",
+      "artistKey": "Big Baby Tape",
+      "artist": "BIG BABY TAPE",
+      "title": "Big Baby Tape - Trap Luv",
+      "url": "https://soundcloud.com/bigbabytape/big-baby-tape-trap-luv",
+      "duration": 138,
+      "artwork": "https://i1.sndcdn.com/artworks-000630356545-p2ukox-t500x500.jpg",
+      "plays": 9515142
+    },
+    {
+      "id": "1403618803",
+      "artistKey": "Big Baby Tape",
+      "artist": "Big Baby Tape",
+      "title": "Like A G6",
+      "url": "https://soundcloud.com/tapeboss/like-a-g6",
+      "duration": 174,
+      "artwork": "https://i1.sndcdn.com/artworks-qTUwEnJzuWzy0yCd-z6xPDA-t500x500.jpg",
+      "plays": 8018845
+    },
+    {
+      "id": "1858119735",
+      "artistKey": "Big Baby Tape",
+      "artist": "Big Baby Tape",
+      "title": "EDM (feat. Платина)",
+      "url": "https://soundcloud.com/tapeboss/edm-feat-platina",
+      "duration": 160,
+      "artwork": "https://i1.sndcdn.com/artworks-83eBLNDPkZhFCkzH-OTTuIQ-t500x500.jpg",
+      "plays": 7800456
+    },
+    {
+      "id": "1616702097",
+      "artistKey": "Big Baby Tape",
+      "artist": "Big Baby Tape",
+      "title": "Dying 2 Live",
+      "url": "https://soundcloud.com/tapeboss/dying-2-live",
+      "duration": 159,
+      "artwork": "https://i1.sndcdn.com/artworks-IaJLzEyHQ7VfvOzZ-lKwYjw-t500x500.jpg",
+      "plays": 6938100
+    },
+    {
+      "id": "2161100271",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "Случайно Наступил На Шприц",
+      "url": "https://soundcloud.com/romchik-338306888/sluchajno-nastupil-na-shpricz",
+      "duration": 94,
+      "artwork": "https://i1.sndcdn.com/artworks-yTeMpInEQvlSJFgD-YyhS5g-t500x500.jpg",
+      "plays": 9291754
+    },
+    {
+      "id": "2405352657",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "ДИНАСТИЯ",
+      "url": "https://soundcloud.com/villianwhy/dinastiya-1",
+      "duration": 151,
+      "artwork": "https://i1.sndcdn.com/artworks-ixV2b4vdLzq5p6TH-EK4Biw-t500x500.jpg",
+      "plays": 6475507
+    },
+    {
+      "id": "2405348130",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "Общество Мертвых Поэтов",
+      "url": "https://soundcloud.com/villianwhy/obshchestvo-mertvykh-poetov-2",
+      "duration": 130,
+      "artwork": "https://i1.sndcdn.com/artworks-wsztd7WFdGiMUJmj-WoUwmA-t500x500.jpg",
+      "plays": 2479849
+    },
+    {
+      "id": "2108535996",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "Курение Вредит Вашему Здоровью",
+      "url": "https://soundcloud.com/romchik-338306888/kurenie-vredit-vashemu",
+      "duration": 113,
+      "artwork": "https://i1.sndcdn.com/artworks-jma3nX0KEpnBnM7Y-Sodf9A-t500x500.jpg",
+      "plays": 1146617
+    },
+    {
+      "id": "2220182975",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "Нехватка Виденья",
+      "url": "https://soundcloud.com/romchik-338306888/villian-nexvatka-videnya",
+      "duration": 110,
+      "artwork": "https://i1.sndcdn.com/artworks-qjSoyHwJf9ie85gz-jUniQw-t500x500.jpg",
+      "plays": 875519
+    },
+    {
+      "id": "2405348142",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "Лифт Упал",
+      "url": "https://soundcloud.com/villianwhy/lift-upal-11",
+      "duration": 107,
+      "artwork": "https://i1.sndcdn.com/artworks-ixV2b4vdLzq5p6TH-EK4Biw-t500x500.jpg",
+      "plays": 650888
+    },
+    {
+      "id": "2399155983",
+      "artistKey": "VILLIAN",
+      "artist": "VILLIAN",
+      "title": "VILLIAN, madk1d - Москва",
+      "url": "https://soundcloud.com/villian-132848026/villian-madk1d-moskva",
+      "duration": 106,
+      "artwork": "https://i1.sndcdn.com/artworks-ExrPGP97sp32oyqs-RhA9xw-t500x500.jpg",
+      "plays": 518921
+    },
+    {
+      "id": "1894502865",
+      "artistKey": "Aarne",
+      "artist": "Aarne",
+      "title": "DRAIN SEASON",
+      "url": "https://soundcloud.com/aarnenba/drain-season",
+      "duration": 122,
+      "artwork": "https://i1.sndcdn.com/artworks-C9nlz79JUItU2whx-zFJPig-t500x500.jpg",
+      "plays": 2977817
+    },
+    {
+      "id": "1322476315",
+      "artistKey": "Aarne",
+      "artist": "aarne",
+      "title": "Aarne, Famous Dex, Uglystephan - Player",
+      "url": "https://soundcloud.com/aarne0/aafamousstephan",
+      "duration": 114,
+      "artwork": "https://i1.sndcdn.com/artworks-hpaEKe7ojcQrpy3x-j8EUNQ-t500x500.jpg",
+      "plays": 1142372
+    },
+    {
+      "id": "2208146903",
+      "artistKey": "Aarne",
+      "artist": "Aarne",
+      "title": "NOBODY (feat. Big Baby Tape)",
+      "url": "https://soundcloud.com/aarnenba/nobody-feat-big-baby-tape",
+      "duration": 176,
+      "artwork": "https://i1.sndcdn.com/artworks-q8KP9vwKdxVyG6xw-dwfwSA-t500x500.png",
+      "plays": 398697
+    },
+    {
+      "id": "2208142715",
+      "artistKey": "Aarne",
+      "artist": "Aarne",
+      "title": "SHOW EM",
+      "url": "https://soundcloud.com/aarnenba/show-em",
+      "duration": 122,
+      "artwork": "https://i1.sndcdn.com/artworks-q8KP9vwKdxVyG6xw-dwfwSA-t500x500.png",
+      "plays": 199990
+    },
+    {
+      "id": "2059376672",
+      "artistKey": "Aarne",
+      "artist": "Aarne",
+      "title": "Slim Shady (feat. BUSHIDO ZHO)",
+      "url": "https://soundcloud.com/aarnenba/slim-shady-feat-bushido-zho",
+      "duration": 149,
+      "artwork": "https://i1.sndcdn.com/artworks-7A31xUqd37JAhWRy-YbBreA-t500x500.png",
+      "plays": 132513
+    },
+    {
+      "id": "2208144311",
+      "artistKey": "Aarne",
+      "artist": "Aarne",
+      "title": "KM",
+      "url": "https://soundcloud.com/aarne-tracks/km-20",
+      "duration": 111,
+      "artwork": "https://i1.sndcdn.com/artworks-POz0f8FZMZwtAhLG-2s5a5g-t500x500.png",
+      "plays": 86556
+    },
+    {
+      "id": "1894507662",
+      "artistKey": "Aarne",
+      "artist": "Aarne",
+      "title": "GO LOW",
+      "url": "https://soundcloud.com/aarnenba/go-low",
+      "duration": 87,
+      "artwork": "https://i1.sndcdn.com/artworks-C9nlz79JUItU2whx-zFJPig-t500x500.jpg",
+      "plays": 85802
+    },
+    {
+      "id": "2269791533",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "8 миля",
+      "url": "https://soundcloud.com/madk1d9/8-milya",
+      "duration": 114,
+      "artwork": "https://i1.sndcdn.com/artworks-icozg85ro2rnnCE8-yJSvEg-t500x500.png",
+      "plays": 16718682
+    },
+    {
+      "id": "2059348776",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "так по***",
+      "url": "https://soundcloud.com/madk1d9/tak-po",
+      "duration": 107,
+      "artwork": "https://i1.sndcdn.com/artworks-kXOQozMfAIWh3Ee4-HujXpw-t500x500.png",
+      "plays": 8990281
+    },
+    {
+      "id": "2059350016",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "засосы",
+      "url": "https://soundcloud.com/madk1d9/zasosy",
+      "duration": 98,
+      "artwork": "https://i1.sndcdn.com/artworks-kXOQozMfAIWh3Ee4-HujXpw-t500x500.png",
+      "plays": 8289107
+    },
+    {
+      "id": "2059350776",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "sexyswag2010",
+      "url": "https://soundcloud.com/madk1d9/sexyswag2010",
+      "duration": 89,
+      "artwork": "https://i1.sndcdn.com/artworks-kXOQozMfAIWh3Ee4-HujXpw-t500x500.png",
+      "plays": 7909514
+    },
+    {
+      "id": "2053862256",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "ты че обиделась",
+      "url": "https://soundcloud.com/madk1d9/ty-che-obidelas-feat-tyomnyy-prints",
+      "duration": 89,
+      "artwork": "https://i1.sndcdn.com/artworks-Z3C5uNgYZ2l2Z93P-74HR7w-t500x500.png",
+      "plays": 6700949
+    },
+    {
+      "id": "2169218040",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "дырки в штанах",
+      "url": "https://soundcloud.com/madk1d9/dyrki-v-shtanakh",
+      "duration": 105,
+      "artwork": "https://i1.sndcdn.com/artworks-nIDkmpIJ1JMSoE6w-AZwXhQ-t500x500.png",
+      "plays": 6492833
+    },
+    {
+      "id": "2059349468",
+      "artistKey": "madk1d",
+      "artist": "madk1d",
+      "title": "супермаркет",
+      "url": "https://soundcloud.com/madk1d9/f15d440a-0a38-47f9-be7f-bb78c746ef88",
+      "duration": 118,
+      "artwork": "https://i1.sndcdn.com/artworks-kXOQozMfAIWh3Ee4-HujXpw-t500x500.png",
+      "plays": 6489503
+    },
+    {
+      "id": "1414741228",
+      "artistKey": "Дора",
+      "artist": "дора",
+      "title": "Дорадура",
+      "url": "https://soundcloud.com/doradura/doradura",
+      "duration": 134,
+      "artwork": "https://i1.sndcdn.com/artworks-XlE2r1WzpWZzY9yG-v4yoBA-t500x500.jpg",
+      "plays": 3375837
+    },
+    {
+      "id": "1414741153",
+      "artistKey": "Дора",
+      "artist": "дора",
+      "title": "Младшая сестра",
+      "url": "https://soundcloud.com/doradura/mladshaya-sestra",
+      "duration": 222,
+      "artwork": "https://i1.sndcdn.com/artworks-XlE2r1WzpWZzY9yG-v4yoBA-t500x500.jpg",
+      "plays": 2338813
+    },
+    {
+      "id": "1414743064",
+      "artistKey": "Дора",
+      "artist": "дора",
+      "title": "втюрилась",
+      "url": "https://soundcloud.com/doradura/vtyurilas",
+      "duration": 124,
+      "artwork": "https://i1.sndcdn.com/artworks-3y7qAQGhmpWzCxkA-ilWa6w-t500x500.jpg",
+      "plays": 1870131
+    },
+    {
+      "id": "2366840627",
+      "artistKey": "Дора",
+      "artist": "Дора",
+      "title": "ЗНАК (feat. Toxi$)",
+      "url": "https://soundcloud.com/dora-452300416/znak-feat-toxi",
+      "duration": 212,
+      "artwork": "https://i1.sndcdn.com/artworks-j3gYMdPuMf7sWZIv-ii30Sw-t500x500.jpg",
+      "plays": 1342499
+    },
+    {
+      "id": "1414751674",
+      "artistKey": "Дора",
+      "artist": "дора",
+      "title": "Вне зоны (при уч. Yanix)",
+      "url": "https://soundcloud.com/doradura/vne-zony-pri-uch-ynx",
+      "duration": 201,
+      "artwork": "https://i1.sndcdn.com/artworks-mtxkGfGR3bVD1VtL-uagOMA-t500x500.jpg",
+      "plays": 1074186
+    },
+    {
+      "id": "2022209685",
+      "artistKey": "Дора",
+      "artist": "Дора",
+      "title": "ЁК",
+      "url": "https://soundcloud.com/dora-452300416/ek-1",
+      "duration": 156,
+      "artwork": "https://i1.sndcdn.com/artworks-Frgt4Jvz2ydzKOTg-zk0KLQ-t500x500.jpg",
+      "plays": 719725
+    },
+    {
+      "id": "1568350639",
+      "artistKey": "Дора",
+      "artist": "дора",
+      "title": "Сан Ларан (при уч. Платина)",
+      "url": "https://soundcloud.com/doradura/san-laran-pri-uch-platina-1",
+      "duration": 201,
+      "artwork": "https://i1.sndcdn.com/artworks-Jn8tqg61KjVL0yGE-bRzK4Q-t500x500.jpg",
+      "plays": 636694
+    },
+    {
+      "id": "1920315524",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "отвратительный король",
+      "url": "https://soundcloud.com/darkprinceee/otvratitelnyy-korol",
+      "duration": 111,
+      "artwork": "https://i1.sndcdn.com/artworks-4MykM7VpcCpYLSRt-yJF3CA-t500x500.jpg",
+      "plays": 15125571
+    },
+    {
+      "id": "1969426559",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "ПАПА +tewiq, фортуна⋆812",
+      "url": "https://soundcloud.com/darkprinceee/papa",
+      "duration": 103,
+      "artwork": "https://i1.sndcdn.com/artworks-utul7tBnWVtj2Iw2-tQrefw-t500x500.png",
+      "plays": 13096928
+    },
+    {
+      "id": "1930572542",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "гной",
+      "url": "https://soundcloud.com/darkprinceee/gnoy",
+      "duration": 89,
+      "artwork": "https://i1.sndcdn.com/artworks-23rgYfpvqb8ZB8nx-NhMkeA-t500x500.jpg",
+      "plays": 12553196
+    },
+    {
+      "id": "2053860244",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "ты че обиделась",
+      "url": "https://soundcloud.com/darkprinceee/ty-che-obidelas",
+      "duration": 90,
+      "artwork": "https://i1.sndcdn.com/artworks-F4N21cyGA1veqm9b-bXtkhg-t500x500.png",
+      "plays": 10743868
+    },
+    {
+      "id": "2171002239",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "овердоз",
+      "url": "https://soundcloud.com/creepypastak1ng/overdose",
+      "duration": 91,
+      "artwork": "https://i1.sndcdn.com/artworks-i4ALQSZz9UyT3Vst-rhmqIQ-t500x500.jpg",
+      "plays": 8791280
+    },
+    {
+      "id": "1950440187",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "Project_1(FFM FREESTYLE) +tewiq",
+      "url": "https://soundcloud.com/darkprinceee/project_1",
+      "duration": 111,
+      "artwork": "https://i1.sndcdn.com/artworks-Dx0nJRdRFcezDW46-I4Qm6Q-t500x500.jpg",
+      "plays": 8548438
+    },
+    {
+      "id": "1887739647",
+      "artistKey": "Тёмный принц",
+      "artist": "тёмный принц",
+      "title": "темная династия - затишье перед закатом том 1 + ГОЛОДНЫЙ",
+      "url": "https://soundcloud.com/darkprinceee/zatishe-pered",
+      "duration": 93,
+      "artwork": "https://i1.sndcdn.com/artworks-kqnSOnP0KkVKwQZm-HBrWvA-t500x500.jpg",
+      "plays": 5208849
+    },
+    {
+      "id": "864852094",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "КПСП",
+      "url": "https://soundcloud.com/gruppaskryptonite/kpsp",
+      "duration": 207,
+      "artwork": "https://i1.sndcdn.com/artworks-H17MyUOreBWlyENP-yLUqMQ-t500x500.jpg",
+      "plays": 1649477
+    },
+    {
+      "id": "1172479459",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "Ты не верь слезам (feat. Therr Maitz) [LAB с Антоном Беляевым]",
+      "url": "https://soundcloud.com/gruppaskryptonite/ty-ne-ver-slezam-feat-therr-maitz-lab-s-antonom-belyaevym-1",
+      "duration": 245,
+      "artwork": "https://i1.sndcdn.com/artworks-6ZphjOuKTfNinIvc-hUX6RA-t500x500.jpg",
+      "plays": 949081
+    },
+    {
+      "id": "998295127",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "Любите, девушки (feat. Therr Maitz) [LAB с Антоном Беляевым]",
+      "url": "https://soundcloud.com/gruppaskryptonite/lyubite-devushki-feat-therr-maitz-lab-s-antonom-belyaevym",
+      "duration": 269,
+      "artwork": "https://i1.sndcdn.com/artworks-9LI9eVoBfA9r3FBH-FISfiA-t500x500.jpg",
+      "plays": 809649
+    },
+    {
+      "id": "864851368",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "3x3 (feat. 104, T-Fest)",
+      "url": "https://soundcloud.com/gruppaskryptonite/3x3-feat-104-t-fest",
+      "duration": 253,
+      "artwork": "https://i1.sndcdn.com/artworks-nFu8eUGSa1cuiglg-bzD3cw-t500x500.jpg",
+      "plays": 429850
+    },
+    {
+      "id": "1165130830",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "Скучаю",
+      "url": "https://soundcloud.com/gruppaskryptonite/skuchayu",
+      "duration": 217,
+      "artwork": "https://i1.sndcdn.com/artworks-dFGBqkbsmYP8wQbR-FrnYDA-t500x500.jpg",
+      "plays": 363612
+    },
+    {
+      "id": "864849889",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "Latinskaya Muzyka",
+      "url": "https://soundcloud.com/gruppaskryptonite/latinskaya-muzyka",
+      "duration": 365,
+      "artwork": "https://i1.sndcdn.com/artworks-2tJ97cLlaS2q0k2w-H2K44g-t500x500.jpg",
+      "plays": 207281
+    },
+    {
+      "id": "864849823",
+      "artistKey": "Скриптонит",
+      "artist": "Gruppa Skryptonite",
+      "title": "Podruga",
+      "url": "https://soundcloud.com/gruppaskryptonite/podruga",
+      "duration": 249,
+      "artwork": "https://i1.sndcdn.com/artworks-2tJ97cLlaS2q0k2w-H2K44g-t500x500.jpg",
+      "plays": 206744
+    },
+    {
+      "id": "895029772",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "Ууу",
+      "url": "https://soundcloud.com/lspolegi/uuu",
+      "duration": 168,
+      "artwork": "https://i1.sndcdn.com/artworks-A7ncCIzARY9y64au-thtzig-t500x500.jpg",
+      "plays": 12217223
+    },
+    {
+      "id": "1183935808",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "Порнозвезда",
+      "url": "https://soundcloud.com/lspolegi/pornozvezda",
+      "duration": 255,
+      "artwork": "https://i1.sndcdn.com/artworks-2drtgXeVx8NCVEWh-3IajoA-t500x500.jpg",
+      "plays": 8927719
+    },
+    {
+      "id": "1183922272",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "Тело",
+      "url": "https://soundcloud.com/lspolegi/telo",
+      "duration": 208,
+      "artwork": "https://i1.sndcdn.com/artworks-xgOJbNu2SJi7TS11-zf63xg-t500x500.jpg",
+      "plays": 6438907
+    },
+    {
+      "id": "1183922044",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "Отброс",
+      "url": "https://soundcloud.com/lspolegi/otbros",
+      "duration": 141,
+      "artwork": "https://i1.sndcdn.com/artworks-xgOJbNu2SJi7TS11-zf63xg-t500x500.jpg",
+      "plays": 6305790
+    },
+    {
+      "id": "1183917226",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "М.Л.Д.",
+      "url": "https://soundcloud.com/lspolegi/mld",
+      "duration": 174,
+      "artwork": "https://i1.sndcdn.com/artworks-7rdisdy6f01kldO7-H1RCUQ-t500x500.jpg",
+      "plays": 6271715
+    },
+    {
+      "id": "1183922377",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "Монетка",
+      "url": "https://soundcloud.com/lspolegi/monetka",
+      "duration": 186,
+      "artwork": "https://i1.sndcdn.com/artworks-xgOJbNu2SJi7TS11-zf63xg-t500x500.jpg",
+      "plays": 6175107
+    },
+    {
+      "id": "1183914994",
+      "artistKey": "ЛСП",
+      "artist": "ЛСП",
+      "title": "Канат",
+      "url": "https://soundcloud.com/lspolegi/kanat",
+      "duration": 194,
+      "artwork": "https://i1.sndcdn.com/artworks-8qhdz79zi93acWWy-pvAv3A-t500x500.jpg",
+      "plays": 6056329
+    },
+    {
+      "id": "496612449",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "судно (Борис Рыжий)",
+      "url": "https://soundcloud.com/molchatdoma/ucypjtb8gi6k",
+      "duration": 141,
+      "artwork": "https://i1.sndcdn.com/artworks-000401307783-p9er1e-t500x500.jpg",
+      "plays": 16854880
+    },
+    {
+      "id": "496612488",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "тоска",
+      "url": "https://soundcloud.com/molchatdoma/hinwppf6ubb7",
+      "duration": 189,
+      "artwork": "https://i1.sndcdn.com/artworks-000401307822-2pk7le-t500x500.jpg",
+      "plays": 5044508
+    },
+    {
+      "id": "496612410",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "клетка",
+      "url": "https://soundcloud.com/molchatdoma/ccgqyj8qmu5l",
+      "duration": 284,
+      "artwork": "https://i1.sndcdn.com/artworks-000401307756-69gwwm-t500x500.jpg",
+      "plays": 4649647
+    },
+    {
+      "id": "496612518",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "танцевать",
+      "url": "https://soundcloud.com/molchatdoma/ejcplleqeilp",
+      "duration": 203,
+      "artwork": "https://i1.sndcdn.com/artworks-000401307849-7rvuyv-t500x500.jpg",
+      "plays": 2027703
+    },
+    {
+      "id": "496612497",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "волны",
+      "url": "https://soundcloud.com/molchatdoma/csbgspyw1wge",
+      "duration": 261,
+      "artwork": "https://i1.sndcdn.com/artworks-000401307828-xmmzyc-t500x500.jpg",
+      "plays": 1627295
+    },
+    {
+      "id": "319765521",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "люди надоели",
+      "url": "https://soundcloud.com/molchatdoma/x7sga0qcwhll",
+      "duration": 179,
+      "artwork": "",
+      "plays": 1606845
+    },
+    {
+      "id": "496612530",
+      "artistKey": "Молчат Дома",
+      "artist": "Molchat Doma",
+      "title": "на дне",
+      "url": "https://soundcloud.com/molchatdoma/7sugxqops8ix",
+      "duration": 248,
+      "artwork": "https://i1.sndcdn.com/artworks-000401307858-iamr6s-t500x500.jpg",
+      "plays": 930735
+    },
+    {
+      "id": "1279453429",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "Танцы",
+      "url": "https://soundcloud.com/shiiiiiiiiiiiiiit/tanczy",
+      "duration": 165,
+      "artwork": "https://i1.sndcdn.com/artworks-qN7bYxs6aTk1rIMn-5vuB6Q-t500x500.jpg",
+      "plays": 12769996
+    },
+    {
+      "id": "495455643",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "Дворы",
+      "url": "https://soundcloud.com/ssshhhiiittttheband/yqhbnsxpvv3y",
+      "duration": 165,
+      "artwork": "https://i1.sndcdn.com/artworks-000400179495-ys2at0-t500x500.jpg",
+      "plays": 8584764
+    },
+    {
+      "id": "495455673",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "Тебя Нет",
+      "url": "https://soundcloud.com/ssshhhiiittttheband/zkeeespnuxty",
+      "duration": 263,
+      "artwork": "https://i1.sndcdn.com/artworks-000400179639-xkjbz6-t500x500.jpg",
+      "plays": 7904826
+    },
+    {
+      "id": "495455667",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "Вишенка",
+      "url": "https://soundcloud.com/ssshhhiiittttheband/c2ryokyjyenr",
+      "duration": 276,
+      "artwork": "https://i1.sndcdn.com/artworks-000400179609-64azfi-t500x500.jpg",
+      "plays": 4668169
+    },
+    {
+      "id": "1279443775",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "Ночь",
+      "url": "https://soundcloud.com/shiiiiiiiiiiiiiit/noch-2",
+      "duration": 158,
+      "artwork": "https://i1.sndcdn.com/artworks-JLqfziKKkHnEf6nB-UWHFWQ-t500x500.jpg",
+      "plays": 4269478
+    },
+    {
+      "id": "227183146",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "Ssshhhiiittt! - Самый Грустный",
+      "url": "https://soundcloud.com/ssshhhiiittt-453782200/ssshhhiiittt",
+      "duration": 234,
+      "artwork": "https://i1.sndcdn.com/artworks-000131849206-grjv97-t500x500.jpg",
+      "plays": 4269257
+    },
+    {
+      "id": "347051540",
+      "artistKey": "ssshhhiiittt!",
+      "artist": "ssshhhiiittt!",
+      "title": "19",
+      "url": "https://soundcloud.com/ssshhhiiittttheband/devyanadtsat",
+      "duration": 301,
+      "artwork": "https://i1.sndcdn.com/artworks-000247333915-5tk5jr-t500x500.jpg",
+      "plays": 4102836
+    },
+    {
+      "id": "2169133629",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Ханнамонтана",
+      "url": "https://soundcloud.com/poshlaymolliii/khannamontana-2",
+      "duration": 187,
+      "artwork": "https://i1.sndcdn.com/artworks-LgjBKhH49ylR24ev-qDAiXQ-t500x500.png",
+      "plays": 2430010
+    },
+    {
+      "id": "2169136914",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Буду твоим пёсиком",
+      "url": "https://soundcloud.com/poshlaymolliii/budu-tvoim-pesikom-2",
+      "duration": 193,
+      "artwork": "https://i1.sndcdn.com/artworks-aQk5gqJitBNT1cy1-nj1yCA-t500x500.png",
+      "plays": 2375133
+    },
+    {
+      "id": "2169146217",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Беспечный рыцарь тьмы",
+      "url": "https://soundcloud.com/poshlaymolliii/bespechnyi-rytsar-tmy-1",
+      "duration": 229,
+      "artwork": "https://i1.sndcdn.com/artworks-zpOTkVoLIjIb2PYF-uhmIhw-t500x500.png",
+      "plays": 1769953
+    },
+    {
+      "id": "2169146223",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Мишка (feat. KATERINA)",
+      "url": "https://soundcloud.com/poshlaymolliii/mishka-feat-katerina-2",
+      "duration": 156,
+      "artwork": "https://i1.sndcdn.com/artworks-zpOTkVoLIjIb2PYF-uhmIhw-t500x500.png",
+      "plays": 1322685
+    },
+    {
+      "id": "2169133614",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Супермаркет",
+      "url": "https://soundcloud.com/poshlaymolliii/supermarket-3",
+      "duration": 210,
+      "artwork": "https://i1.sndcdn.com/artworks-LgjBKhH49ylR24ev-qDAiXQ-t500x500.png",
+      "plays": 1211566
+    },
+    {
+      "id": "613119228",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Пошлая Молли - 2013",
+      "url": "https://soundcloud.com/milana-milana-607220536/poshlaya-molli-2013",
+      "duration": 161,
+      "artwork": "https://i1.sndcdn.com/artworks-000527499015-aotow7-t500x500.jpg",
+      "plays": 1047009
+    },
+    {
+      "id": "2169133617",
+      "artistKey": "ПОШЛАЯ МОЛЛИ",
+      "artist": "Пошлая Молли",
+      "title": "Нон стоп",
+      "url": "https://soundcloud.com/poshlaymolliii/non-stop-1",
+      "duration": 210,
+      "artwork": "https://i1.sndcdn.com/artworks-LgjBKhH49ylR24ev-qDAiXQ-t500x500.png",
+      "plays": 860947
+    }
+  ]
+}
