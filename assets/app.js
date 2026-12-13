@@ -214,12 +214,9 @@ const state = {
   youtubeError: false,
   originalsOnly: true,
   autoSkipAge: false,
-  soundcloudError: false,
   results: { soundcloud: [], youtube: [], audius: [], itunes: [] },
   catalog: [],
   catalogLoaded: false,
-  soundcloudClientId: '',
-  soundcloudProxyUrl: '',
   homeArtist: 'Kizaru',
   account: null,
 };
@@ -237,7 +234,6 @@ function emptyData() {
   return {
     likes: [], playlists: [], links: [],
     volume: 0.8, shuffle: false, repeat: 'off', muted: false, autoSkipAge: false,
-    soundcloudClientId: '', soundcloudProxyUrl: '',
   };
 }
 
@@ -251,8 +247,6 @@ function snapshotData() {
     repeat: state.repeat,
     muted: state.muted,
     autoSkipAge: state.autoSkipAge,
-    soundcloudClientId: state.soundcloudClientId,
-    soundcloudProxyUrl: state.soundcloudProxyUrl,
   };
 }
 
@@ -268,8 +262,6 @@ function applySavedData(data, { reset = false } = {}) {
     state.repeat = empty.repeat;
     state.muted = empty.muted;
     state.autoSkipAge = empty.autoSkipAge;
-    state.soundcloudClientId = empty.soundcloudClientId;
-    state.soundcloudProxyUrl = empty.soundcloudProxyUrl;
   }
   if (Array.isArray(d.likes)) state.likes = d.likes.filter((t) => t && t.key && t.title);
   if (Array.isArray(d.playlists)) state.playlists = normalizePlaylists(d.playlists);
@@ -279,8 +271,6 @@ function applySavedData(data, { reset = false } = {}) {
   if (['off', 'all', 'one'].includes(d.repeat)) state.repeat = d.repeat;
   if (typeof d.muted === 'boolean') state.muted = d.muted;
   if (typeof d.autoSkipAge === 'boolean') state.autoSkipAge = d.autoSkipAge;
-  if (typeof d.soundcloudClientId === 'string') state.soundcloudClientId = d.soundcloudClientId;
-  if (typeof d.soundcloudProxyUrl === 'string') state.soundcloudProxyUrl = d.soundcloudProxyUrl;
 }
 
 function loadState() {
@@ -948,37 +938,8 @@ function searchSoundCloudCatalog(query) {
     .map((row) => row.track);
 }
 
-async function searchSoundCloudLive(query) {
-  const proxy = String(state.soundcloudProxyUrl || '').trim();
-  if (!proxy) return [];
-  let endpoint;
-  try {
-    endpoint = new URL(proxy);
-  } catch (err) {
-    throw new Error('Проверь URL SoundCloud Worker');
-  }
-  if (endpoint.protocol !== 'https:' && endpoint.hostname !== 'localhost' && endpoint.hostname !== '127.0.0.1') {
-    throw new Error('Поиск SoundCloud должен идти по HTTPS');
-  }
-  endpoint.searchParams.set('q', query);
-  endpoint.searchParams.set('limit', '30');
-  if (state.soundcloudClientId) endpoint.searchParams.set('client_id', state.soundcloudClientId);
-  const data = await fetchJSON(endpoint.toString(), 15000);
-  const list = Array.isArray(data) ? data : (data.collection || data.tracks || []);
-  return list.map((t) => normalizeSoundCloud(t)).filter(Boolean);
-}
-
 async function soundcloudSearch(query) {
-  const base = searchSoundCloudCatalog(query);
-  if (!state.soundcloudProxyUrl) return base;
-  const live = await searchSoundCloudLive(query);
-  const seen = new Set(base.map((t) => t.key));
-  return live.concat(base).filter((t) => {
-    if (seen.has(t.key) && base.includes(t)) return true;
-    if (seen.has(t.key)) return false;
-    seen.add(t.key);
-    return true;
-  });
+  return searchSoundCloudCatalog(query);
 }
 
 async function fetchJSON(url, ms = 12000) {
@@ -1461,7 +1422,7 @@ async function loadRussianRail(artistName) {
     .sort((a, b) => (b.plays || 0) - (a.plays || 0))
     .slice(0, 14);
   if (!tracks.length) {
-    rail.innerHTML = `<div class="panel"><div><strong>Пока нет треков ${esc(artist.name)} в базе</strong><div class="hint">Можно открыть поиск SoundCloud или подключить живой каталог.</div></div><button class="btn btn--sm btn--ghost" data-action="sc-settings">${icon('settings')} Настроить</button></div>`;
+    rail.innerHTML = `<div class="panel"><div><strong>Пока нет треков ${esc(artist.name)} в базе</strong><div class="hint">Открой поиск SoundCloud или добавь ссылку на трек.</div></div><button class="btn btn--sm btn--ghost" data-action="sc-settings">${icon('info')} О поиске</button></div>`;
     return;
   }
   const listId = registerList(tracks);
@@ -1505,7 +1466,7 @@ function renderSearch() {
       <section class="searchhead">
         <div class="searchhead__kicker">SoundCloud · каталог</div>
         <h1 class="searchhead__title">Найди свою волну</h1>
-        <p class="hint" style="margin-top:8px">Ищи по базе оригинальных релизов или подключи живой поиск SoundCloud.</p>
+        <p class="hint" style="margin-top:8px">Ищи по встроенному каталогу или открой результаты на SoundCloud.</p>
       </section>
       <section class="section">
         <div class="section__head"><h2>Русские артисты</h2><span class="section__hint">${state.catalog.length} треков в базе</span></div>
@@ -1517,8 +1478,8 @@ function renderSearch() {
           ${GENRES.map((g) => `<button class="chip" data-action="genre" data-genre="${esc(g)}">${esc(g)}</button>`).join('')}
         </div>
         <div style="margin-top:26px">
-          <div class="notice notice--sc">${icon('info')} Воспроизведение идёт официальным SoundCloud-плеером. База работает без ключей; живой поиск требует Worker и client_id (можно задать его в настройках или как секрет Worker).</div>
-          <div class="sc-search-settings"><button class="btn btn--ghost btn--sm" data-action="sc-settings">${icon('settings')} Настроить поиск SoundCloud</button></div>
+          <div class="notice notice--sc">${icon('info')} Поиск работает по каталогу VOLNA. Воспроизведение — официальным SoundCloud-плеером; для других треков добавь ссылку или открой поиск SoundCloud.</div>
+          <div class="sc-search-settings"><button class="btn btn--ghost btn--sm" data-action="sc-settings">${icon('info')} О поиске</button></div>
         </div>
       </section>`;
     return;
@@ -1533,9 +1494,7 @@ function renderSearch() {
     body = emptyState(
       'search',
       'Ничего не нашлось',
-      state.soundcloudError
-        ? 'Живой поиск не ответил. Проверь client_id и Worker; встроенная база всё ещё доступна по артистам на странице поиска.'
-        : 'В этой версии базы такого трека нет. Подключи живой поиск или добавь ссылку на SoundCloud.'
+      'В каталоге VOLNA такого трека нет. Открой SoundCloud или добавь ссылку на трек.'
     );
   } else {
     body = trackListHTML(list);
@@ -1552,10 +1511,10 @@ function renderSearch() {
       </div>
       <div class="tab-tools" style="margin-top:14px">
         ${list.length ? `<button class="btn btn--ghost btn--sm" data-action="save-sc-all">${icon('plus')} Сохранить всё</button>` : ''}
-        <button class="btn btn--ghost btn--sm" data-action="sc-settings">${icon('settings')} Поиск и API</button>
+        <button class="btn btn--ghost btn--sm" data-action="sc-settings">${icon('info')} О поиске</button>
         <a class="btn btn--ghost btn--sm" href="https://soundcloud.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener">${icon('external')} Искать на SoundCloud</a>
       </div>
-      <div class="notice notice--sc">${icon('info')} Воспроизведение — официальный SoundCloud embed. ${state.soundcloudProxyUrl ? 'Живой поиск подключён; в выдаче могут быть пользовательские загрузки.' : 'Сейчас показана встроенная подборка VOLNA.'}${state.soundcloudError ? ' Worker временно недоступен — показана база.' : ''}</div>
+      <div class="notice notice--sc">${icon('info')} Показан встроенный каталог VOLNA. Воспроизведение идёт через официальный SoundCloud-плеер.</div>
     </section>
     <section class="section">${body}</section>`;
 
@@ -1569,7 +1528,6 @@ async function runSearch(query) {
   state.searchLoading = true;
   state.searchError = null;
   state.youtubeError = false;
-  state.soundcloudError = false;
   renderSearch();
 
   const [sc] = await Promise.allSettled([soundcloudSearch(q)]);
@@ -1581,7 +1539,6 @@ async function runSearch(query) {
     audius: [],
     itunes: [],
   };
-  state.soundcloudError = sc.status === 'rejected';
   state.searchError = null;
   state.youtubeError = false;
   state.searchLoading = false;
@@ -1594,40 +1551,17 @@ function openSoundCloudSettings() {
     <div class="modal__head">
       <div>
         <div class="modal__kicker">Каталог</div>
-        <h3>Поиск SoundCloud</h3>
+        <h3>Поиск по SoundCloud</h3>
       </div>
       <button class="icon-btn" data-close aria-label="Закрыть">${icon('close')}</button>
     </div>
-    <p class="hint sc-settings__intro">База VOLNA и добавление ссылок работают без подписки и API. Для создания нового SoundCloud API-приложения нужна активная подписка Artist Pro. Не покупай её ради VOLNA: если у тебя нет собственного client_id, оставь поля пустыми.</p>
-    <form id="scSettingsForm" class="form">
-      <div class="field">
-        <label for="scClientId">SoundCloud client_id</label>
-        <input id="scClientId" name="clientId" autocomplete="off" spellcheck="false" maxlength="160" value="${esc(state.soundcloudClientId)}" placeholder="Например, из своего SoundCloud API app">
-      </div>
-      <div class="field">
-        <label for="scWorkerUrl">URL поиска Worker (необязательно)</label>
-        <input id="scWorkerUrl" name="workerUrl" type="url" inputmode="url" autocomplete="url" spellcheck="false" maxlength="500" value="${esc(state.soundcloudProxyUrl)}" placeholder="https://volna-sc-search.example.workers.dev">
-      </div>
-      <p class="hint">SoundCloud не разрешает прямой запрос к search API из браузера (CORS). Worker проксирует только поиск; client_id можно ввести здесь или сохранить секретом Worker. Если для API-приложения требуется Artist Pro, оставь эти поля пустыми: встроенная база и ручное добавление ссылок продолжат работать.</p>
-      <div class="modal__actions">
-        <button type="button" class="btn btn--ghost" data-close>Отмена</button>
-        <button type="submit" class="btn btn--grad">${icon('check')} Сохранить</button>
-      </div>
-    </form>
-    <p class="sc-settings__docs"><a href="https://developers.soundcloud.com/" target="_blank" rel="noopener">Документация SoundCloud API ${icon('external')}</a></p>
+    <p class="hint sc-settings__intro">VOLNA ищет в своём каталоге из ${state.catalog.length} треков. Для большего выбора открой SoundCloud: API-приложение сейчас требует Artist Pro. Покупать подписку ради VOLNA не нужно.</p>
+    <p class="hint">Ссылку на понравившийся трек можно добавить в VOLNA и слушать через официальный SoundCloud-плеер.</p>
+    <div class="modal__actions">
+      <button type="button" class="btn btn--ghost" data-close>Закрыть</button>
+      <a class="btn btn--grad" href="https://soundcloud.com/search" target="_blank" rel="noopener">${icon('external')} Открыть SoundCloud</a>
+    </div>
   `);
-  const form = $('#scSettingsForm');
-  if (!form) return;
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const fd = new FormData(form);
-    state.soundcloudClientId = String(fd.get('clientId') || '').trim();
-    state.soundcloudProxyUrl = String(fd.get('workerUrl') || '').trim().replace(/\/+$/, '');
-    persist();
-    closeModal();
-    toast(state.soundcloudProxyUrl ? 'Живой поиск SoundCloud подключён' : 'Сохранена локальная база SoundCloud');
-    if (state.view === 'search' && state.query.trim()) runSearch(state.query);
-  });
 }
 
 /* ---------- библиотека ---------- */
@@ -3011,7 +2945,6 @@ function onSearchInput() {
     state.searchLoading = false;
     state.searchError = null;
     state.youtubeError = false;
-    state.soundcloudError = false;
     renderSearch();
     return;
   }
@@ -3111,7 +3044,6 @@ function bindEvents() {
     state.searchLoading = false;
     state.searchError = null;
     state.youtubeError = false;
-    state.soundcloudError = false;
     if (state.view === 'search') renderSearch();
     dom.searchInput.focus();
   });
