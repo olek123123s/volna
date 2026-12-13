@@ -1,6 +1,0 @@
-name = "volna-soundcloud-search"
-main = "soundcloud-search-worker.js"
-compatibility_date = "2026-12-13"
-
-# Перед публикацией добавь секрет:
-# npx wrangler secret put SC_CLIENT_ID
