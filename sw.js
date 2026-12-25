@@ -1,9 +1,12 @@
-const CACHE_NAME = 'volna-shell-v8';
+const CACHE_NAME = 'volna-shell-v9';
 const APP_SHELL = [
   './',
   './index.html',
+  './my-soundcloud.html',
+  './privacy.html',
   './assets/styles.css',
   './assets/app.js',
+  './assets/my-soundcloud.js',
   './assets/icon.svg',
   './manifest.webmanifest',
   './catalog/tracks.json',
@@ -31,12 +34,18 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
   if (request.mode === 'navigate') {
+    const cacheUrl = new URL(request.url);
+    const hasQuery = !!cacheUrl.search;
+    cacheUrl.search = '';
+    const cacheKey = cacheUrl.toString();
     event.respondWith(
       fetch(request).then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+        if (response.ok && !hasQuery) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(cacheKey, copy));
+        }
         return response;
-      }).catch(() => caches.match('./index.html'))
+      }).catch(() => caches.match(cacheKey).then((cached) => cached || caches.match('./index.html')))
     );
     return;
   }

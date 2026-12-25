@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f2">
+  <title>Конфиденциальность — VOLNA</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <style>
+    .privacy-page { min-height: 100vh; padding: 28px 20px 56px; color: #24211f; }
+    .privacy-wrap { width: min(760px, 100%); margin: 0 auto; padding: 22px; border: 1px solid rgba(30,25,20,.12); border-radius: 18px; background: rgba(255,255,255,.9); }
+    .privacy-wrap a { color: #a63b00; }
+    .privacy-wrap p, .privacy-wrap li { color: #5d5752; line-height: 1.7; }
+    .privacy-wrap h1 { letter-spacing: -.04em; }
+  </style>
+</head>
+<body>
+  <main class="privacy-page">
+    <article class="privacy-wrap">
+      <p><a href="./index.html">← VOLNA</a></p>
+      <h1>Конфиденциальность</h1>
+      <p>Страница «Мой SoundCloud аккаунт» использует официальный SoundCloud API
+        только после твоего OAuth-согласия и показывает данные подключённого
+        аккаунта: профиль, его треки и плейлисты.</p>
+      <ul>
+        <li>Client ID и URL Cloudflare Worker сохраняются в localStorage этого браузера. Client ID не является секретом.</li>
+        <li>Access token, refresh token, OAuth state и PKCE verifier хранятся только в sessionStorage текущей вкладки. При закрытии вкладки браузер удаляет sessionStorage.</li>
+        <li>Профиль, треки и плейлисты хранятся только в оперативной памяти страницы и не сохраняются в VOLNA, GitHub Pages или Cloudflare Worker.</li>
+        <li>Код Worker не сохраняет код авторизации, refresh token, запросы или ответы; Client Secret хранится в Cloudflare Secrets. Cloudflare обрабатывает запрос обмена, а SoundCloud получает официальные API-запросы.</li>
+        <li>Запросы метаданных выполняются напрямую к официальному `api.soundcloud.com`. Аудиофайлы не скачиваются и не проксируются.</li>
+      </ul>
+      <p>Кнопка «Отключить аккаунт» удаляет токены из текущей вкладки и просит
+        SoundCloud отозвать токены приложения через `/disconnect`. Если вкладка
+        закрыта до отзыва, отозвать доступ можно в настройках подключённых
+        приложений SoundCloud.</p>
+      <p>VOLNA не использует аналитику, рекламные трекеры или собственную базу
+        данных для SoundCloud API. Доступ к аккаунту можно отозвать в любой
+        момент в настройках SoundCloud.</p>
+      <p><a href="https://developers.soundcloud.com/docs/api/terms-of-use" target="_blank" rel="noopener">SoundCloud API Terms of Use</a></p>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f2">
+  <meta name="referrer" content="no-referrer">
+  <title>Мой аккаунт SoundCloud — VOLNA</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <style>
+    .sc-account-page { min-height: 100vh; padding: 28px 20px 56px; color: #24211f; }
+    .sc-account-wrap { width: min(920px, 100%); margin: 0 auto; }
+    .sc-account-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 32px; }
+    .sc-account-brand { font-size: 19px; font-weight: 850; letter-spacing: -.04em; }
+    .sc-account-brand span { color: #f45100; }
+    .sc-account-top a, .sc-account-links a { color: #a63b00; text-decoration: none; }
+    .sc-account-top a:hover, .sc-account-links a:hover { text-decoration: underline; }
+    .sc-account-hero { margin-bottom: 22px; }
+    .sc-account-kicker { color: #a63b00; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .sc-account-hero h1 { margin: 8px 0; font-size: clamp(30px, 5vw, 46px); line-height: 1.08; letter-spacing: -.045em; }
+    .sc-account-hero p, .sc-account-note, .sc-account-help { color: #69635f; line-height: 1.6; }
+    .sc-account-panel { margin-top: 16px; padding: 20px; border: 1px solid rgba(30, 25, 20, .12); border-radius: 18px; background: rgba(255, 255, 255, .86); box-shadow: 0 8px 28px rgba(20, 15, 10, .045); }
+    .sc-account-panel h2 { margin: 0 0 12px; font-size: 19px; }
+    .sc-account-form { display: grid; gap: 13px; }
+    .sc-account-field { display: grid; gap: 6px; }
+    .sc-account-field label { color: #6d6660; font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    .sc-account-field input, .sc-account-search { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid rgba(30, 25, 20, .16); border-radius: 10px; outline: none; color: #24211f; background: #fff; font: inherit; }
+    .sc-account-field input:focus, .sc-account-search:focus { border-color: #ff7b3b; box-shadow: 0 0 0 3px rgba(255, 85, 0, .1); }
+    .sc-account-help { margin: 0; font-size: 13px; }
+    .sc-account-code { display: block; overflow-wrap: anywhere; margin-top: 6px; padding: 9px 10px; border-radius: 9px; color: #48413d; background: #f5f2ef; font: 12px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .sc-account-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+    .sc-account-button { min-height: 42px; padding: 10px 15px; border: 1px solid rgba(30, 25, 20, .15); border-radius: 11px; cursor: pointer; color: #312a26; background: #fff; font: inherit; font-size: 13px; font-weight: 750; }
+    .sc-account-button:hover:not(:disabled) { background: #fff4ed; border-color: rgba(255, 85, 0, .35); }
+    .sc-account-button:disabled { cursor: not-allowed; opacity: .48; }
+    .sc-account-button--primary { border-color: #f45100; color: #fff; background: #f45100; }
+    .sc-account-button--primary:hover:not(:disabled) { color: #fff; background: #d94300; }
+    .sc-account-note { padding: 12px 14px; border-left: 3px solid #f45100; border-radius: 8px; background: #fff6f0; font-size: 13px; }
+    .sc-account-status { min-height: 22px; margin: 12px 0 0; color: #625a54; font-size: 13px; }
+    .sc-account-status[data-kind="error"] { color: #a12616; }
+    .sc-account-status[data-kind="success"] { color: #247044; }
+    .sc-account-profile { margin: 0 0 14px; color: #514a45; }
+    .sc-account-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 16px; margin-top: 16px; }
+    .sc-account-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+    .sc-account-item { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 12px; border: 1px solid rgba(30, 25, 20, .09); border-radius: 11px; background: #fff; }
+    .sc-account-item-main { min-width: 0; }
+    .sc-account-item-title { display: block; overflow: hidden; color: #28221e; font-size: 13px; font-weight: 750; text-overflow: ellipsis; white-space: nowrap; }
+    .sc-account-item-meta { display: block; margin-top: 3px; color: #817973; font-size: 11px; }
+    .sc-account-open { flex: none; color: #a63b00; font-size: 12px; font-weight: 750; text-decoration: none; }
+    .sc-account-empty { margin: 0; color: #817973; font-size: 13px; }
+    .sc-account-links { margin-top: 26px; color: #77706a; font-size: 12px; }
+    @media (max-width: 680px) {
+      .sc-account-page { padding: 18px 14px 40px; }
+      .sc-account-top { margin-bottom: 24px; }
+      .sc-account-panel { padding: 15px; }
+      .sc-account-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sc-account-page">
+    <div class="sc-account-wrap">
+      <header class="sc-account-top">
+        <a class="sc-account-brand" href="./index.html" aria-label="Вернуться в VOLNA">VOLNA<span>.</span></a>
+        <a href="./index.html">← В плеер</a>
+      </header>
+
+      <section class="sc-account-hero">
+        <div class="sc-account-kicker">Официальный SoundCloud API · OAuth 2.1</div>
+        <h1>Твой аккаунт</h1>
+        <p>Показываем только треки и плейлисты аккаунта, который ты подключишь. Для поиска по чужим профилям эта страница API не используется.</p>
+      </section>
+
+      <p class="sc-account-note">
+        Клиентский секрет вводить сюда не нужно. Он хранится только в Cloudflare Worker.
+        OAuth-токены живут в текущей вкладке; метаданные треков не сохраняются после её закрытия.
+        <a href="./privacy.html">Как обрабатываются данные</a>.
+      </p>
+
+      <section class="sc-account-panel" aria-labelledby="configHeading">
+        <h2 id="configHeading">Настройка приложения</h2>
+        <form class="sc-account-form" id="configForm">
+          <div class="sc-account-field">
+            <label for="clientId">Client ID</label>
+            <input id="clientId" name="clientId" autocomplete="off" spellcheck="false" maxlength="200" required>
+          </div>
+          <div class="sc-account-field">
+            <label for="workerUrl">URL Cloudflare Worker</label>
+            <input id="workerUrl" name="workerUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://volna-oauth-token.example.workers.dev" required>
+          </div>
+          <p class="sc-account-help">Client ID не является секретом. Worker URL и Client ID сохраняются в настройках этого браузера.</p>
+          <div>
+            <span class="sc-account-help">Redirect URI — его нужно указать в настройках приложения SoundCloud:</span>
+            <code class="sc-account-code" id="redirectUri"></code>
+          </div>
+          <div class="sc-account-actions">
+            <button class="sc-account-button" type="submit">Сохранить настройки</button>
+          </div>
+        </form>
+
+        <div class="sc-account-actions">
+          <button class="sc-account-button sc-account-button--primary" id="connectButton" type="button" disabled>Подключить SoundCloud</button>
+          <button class="sc-account-button" id="refreshButton" type="button" hidden>Обновить мои данные</button>
+          <button class="sc-account-button" id="disconnectButton" type="button" hidden>Отключить аккаунт</button>
+        </div>
+        <p class="sc-account-status" id="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="sc-account-panel" id="results" aria-labelledby="resultsHeading" hidden>
+        <h2 id="resultsHeading">Мои данные</h2>
+        <p class="sc-account-profile" id="profile"></p>
+        <div class="sc-account-field">
+          <label for="trackFilter">Фильтр по моим трекам</label>
+          <input class="sc-account-search" id="trackFilter" type="search" autocomplete="off" placeholder="Название трека">
+        </div>
+        <div class="sc-account-grid">
+          <section aria-labelledby="tracksHeading">
+            <h2 id="tracksHeading">Мои треки</h2>
+            <ul class="sc-account-list" id="tracks"></ul>
+          </section>
+          <section aria-labelledby="playlistsHeading">
+            <h2 id="playlistsHeading">Мои плейлисты</h2>
+            <ul class="sc-account-list" id="playlists"></ul>
+          </section>
+        </div>
+      </section>
+
+      <footer class="sc-account-links">
+        VOLNA не скачивает и не воспроизводит аудиофайлы через API.
+        <a href="https://developers.soundcloud.com/docs/api/terms-of-use" target="_blank" rel="noopener">Условия API SoundCloud</a>
+        · <a href="./privacy.html">Конфиденциальность</a>
+      </footer>
+    </div>
+  </main>
+  <script src="./assets/my-soundcloud.js"></script>
+</body>
+</html>
